@@ -10,7 +10,9 @@
     "predev": "node scripts/update-build-hash.js",
     "dev": "nodemon",
     "prd": "pm2 start ecosystem.config.js --env production",
-    "publish": "node publish"
+    "publish": "node publish",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "engines": {
     "node": ">= 16",
@@ -64,7 +66,8 @@
     "ts-node": "^10.9.1",
     "tsc-alias": "^1.8.8",
     "tsconfig-paths": "^4.2.0",
-    "typescript": "^5.2.2"
+    "typescript": "^5.2.2",
+    "wrangler": "^4.85.0"
   },
   "nodemonConfig": {
     "ext": "js,ts",
